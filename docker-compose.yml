@@ -1,0 +1,14 @@
+services:
+  mediabridge:
+    image: lyricify/media-bridge:latest
+    container_name: mediabridge
+    restart: unless-stopped
+    ports:
+      - "31025:31025"
+    environment:
+      - TZ=Asia/Shanghai
+      - DATA_DIR=/data
+      - PORT=31025
+    volumes:
+      - ./data:/data
+      - ./strm:/strm
