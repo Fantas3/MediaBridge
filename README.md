@@ -1,6 +1,11 @@
 # MediaBridge
 
-[![Docker Pulls](https://img.shields.io/docker/pulls/lyricify/media-bridge)](https://hub.docker.com/r/lyricify/media-bridge) [![Docker Image Version](https://img.shields.io/docker/v/lyricify/media-bridge)](https://hub.docker.com/r/lyricify/media-bridge)
+<p align="center">
+  <a href="https://hub.docker.com/r/lyricify/media-bridge"><img src="https://img.shields.io/docker/pulls/lyricify/media-bridge?style=for-the-badge&logo=docker&logoColor=white&label=DOCKER%20PULLS" alt="Docker Pulls"></a><br>
+  <a href="https://hub.docker.com/r/lyricify/media-bridge"><img src="https://img.shields.io/badge/DOCKER%20IMAGE-LYRICIFY%2FMEDIA--BRIDGE-blue?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Image"></a><br>
+  <img src="https://img.shields.io/badge/VERSION-1.0.0-8A63FF?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/ARCH-AMD64-222222?style=for-the-badge" alt="Arch">
+</p>
 
 **光鸭云盘 → Emby / Jellyfin / Plex 的 STRM 播放网关，含重命名整理刮削。**
 
