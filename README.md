@@ -21,6 +21,8 @@
 
 ## 部署
 
+方式一：Docker Compose
+
 ```yaml
 services:
   mediabridge:
@@ -41,6 +43,23 @@ services:
 ```bash
 docker compose up -d
 ```
+
+方式二：docker run 单机命令（不用 Compose 时直接执行这一串）
+
+```bash
+docker run -d \
+  --name mediabridge \
+  --restart unless-stopped \
+  -p 31025:31025 \
+  -e TZ=Asia/Shanghai \
+  -e DATA_DIR=/data \
+  -e PORT=31025 \
+  -v ./data:/data \
+  -v ./strm:/strm \
+  lyricify/media-bridge:1.0.0
+```
+
+更新时：`docker pull lyricify/media-bridge:1.0.0` 后删旧容器再执行上面命令（挂载目录不变，数据保留）。
 
 启动后打开 `http://你的IP:31025`，首次设置管理员账号，扫码登录光鸭云盘。
 
