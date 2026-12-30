@@ -1,5 +1,6 @@
 # MediaBridge
 
+[![Docker Pulls](https://img.shields.io/docker/pulls/lyricify/media-bridge)](https://hub.docker.com/r/lyricify/media-bridge) [![Docker Image Version](https://img.shields.io/docker/v/lyricify/media-bridge)](https://hub.docker.com/r/lyricify/media-bridge)
 
 **光鸭云盘 → Emby / Jellyfin / Plex 的 STRM 播放网关，含重命名整理刮削。**
 
